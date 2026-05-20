@@ -1,0 +1,74 @@
+2026-05-19 14:41:51,095 - INFO - Starting extraction from Open Meteo API...
+2026-05-19 14:41:53,804 - INFO - Extracted data for Mumbai
+2026-05-19 14:41:56,260 - INFO - Extracted data for Delhi
+2026-05-19 14:41:58,714 - INFO - Extracted data for Bangalore
+2026-05-19 14:42:01,113 - INFO - Extracted data for Chennai
+2026-05-19 14:42:03,590 - INFO - Extracted data for Kolkata
+2026-05-19 14:42:06,028 - INFO - Extracted data for Hyderabad
+2026-05-19 14:42:08,469 - INFO - Extracted data for Pune
+2026-05-19 14:42:10,930 - INFO - Extracted data for Ahmedabad
+2026-05-19 14:42:13,339 - INFO - Extracted data for Jaipur
+2026-05-19 14:42:15,823 - INFO - Extracted data for Lucknow
+2026-05-19 14:42:15,825 - INFO - Extracted 10 cities successfully!
+2026-05-19 16:35:14,144 - INFO - Starting extraction from Open Meteo API...
+2026-05-19 16:35:16,811 - INFO - Extracted data for Mumbai
+2026-05-19 16:35:19,974 - INFO - Extracted data for Delhi
+2026-05-19 16:35:22,447 - INFO - Extracted data for Bangalore
+2026-05-19 16:35:24,913 - INFO - Extracted data for Chennai
+2026-05-19 16:35:27,419 - INFO - Extracted data for Kolkata
+2026-05-19 16:35:29,827 - INFO - Extracted data for Hyderabad
+2026-05-19 16:35:32,312 - INFO - Extracted data for Pune
+2026-05-19 16:35:34,775 - INFO - Extracted data for Ahmedabad
+2026-05-19 16:35:37,216 - INFO - Extracted data for Jaipur
+2026-05-19 16:35:39,655 - INFO - Extracted data for Lucknow
+2026-05-19 16:35:39,657 - INFO - Extracted 10 cities successfully!
+2026-05-19 16:36:32,551 - INFO - Starting extraction from Open Meteo API...
+2026-05-19 16:36:35,063 - INFO - Extracted data for Mumbai
+2026-05-19 16:36:37,420 - INFO - Extracted data for Delhi
+2026-05-19 16:36:39,909 - INFO - Extracted data for Bangalore
+2026-05-19 16:36:42,271 - INFO - Extracted data for Chennai
+2026-05-19 16:36:44,684 - INFO - Extracted data for Kolkata
+2026-05-19 16:36:47,114 - INFO - Extracted data for Hyderabad
+2026-05-19 16:36:49,572 - INFO - Extracted data for Pune
+2026-05-19 16:36:52,049 - INFO - Extracted data for Ahmedabad
+2026-05-19 16:36:54,446 - INFO - Extracted data for Jaipur
+2026-05-19 16:36:56,824 - INFO - Extracted data for Lucknow
+2026-05-19 16:36:56,827 - INFO - Extracted 10 cities successfully!
+2026-05-19 16:38:00,016 - INFO - Starting extraction from Open Meteo API...
+2026-05-19 16:38:02,523 - INFO - Extracted data for Mumbai
+2026-05-19 16:38:04,934 - INFO - Extracted data for Delhi
+2026-05-19 16:38:07,335 - INFO - Extracted data for Bangalore
+2026-05-19 16:38:09,777 - INFO - Extracted data for Chennai
+2026-05-19 16:38:12,233 - INFO - Extracted data for Kolkata
+2026-05-19 16:38:14,659 - INFO - Extracted data for Hyderabad
+2026-05-19 16:38:18,137 - INFO - Extracted data for Pune
+2026-05-19 16:38:20,583 - INFO - Extracted data for Ahmedabad
+2026-05-19 16:38:23,035 - INFO - Extracted data for Jaipur
+2026-05-19 16:38:25,463 - INFO - Extracted data for Lucknow
+2026-05-19 16:38:25,466 - INFO - Extracted 10 cities successfully!
+2026-05-19 20:16:40,252 - INFO - Starting extraction from Open Meteo API...
+2026-05-19 20:16:42,913 - INFO - Extracted data for Mumbai
+2026-05-19 20:16:46,298 - INFO - Extracted data for Delhi
+2026-05-19 20:16:48,785 - INFO - Extracted data for Bangalore
+2026-05-19 20:16:51,231 - INFO - Extracted data for Chennai
+2026-05-19 20:16:53,792 - INFO - Extracted data for Kolkata
+2026-05-19 20:16:56,253 - INFO - Extracted data for Hyderabad
+2026-05-19 20:16:58,884 - INFO - Extracted data for Pune
+2026-05-19 20:17:01,311 - INFO - Extracted data for Ahmedabad
+2026-05-19 20:17:03,813 - INFO - Extracted data for Jaipur
+2026-05-19 20:17:06,328 - INFO - Extracted data for Lucknow
+2026-05-19 20:17:06,330 - INFO - Extracted 10 cities successfully!
+2026-05-19 20:17:06,357 - INFO - Starting extraction from Open Meteo API...
+2026-05-19 20:17:09,005 - INFO - Extracted data for Mumbai
+2026-05-19 20:17:11,402 - INFO - Extracted data for Delhi
+2026-05-19 20:17:13,935 - INFO - Extracted data for Bangalore
+2026-05-19 20:17:16,349 - INFO - Extracted data for Chennai
+2026-05-19 20:17:20,013 - INFO - Extracted data for Kolkata
+2026-05-19 20:17:22,636 - INFO - Extracted data for Hyderabad
+2026-05-19 20:17:25,303 - INFO - Extracted data for Pune
+2026-05-19 20:17:27,781 - INFO - Extracted data for Ahmedabad
+2026-05-19 20:17:30,485 - INFO - Extracted data for Jaipur
+2026-05-19 20:17:32,901 - INFO - Extracted data for Lucknow
+2026-05-19 20:17:32,903 - INFO - Extracted 10 cities successfully!
+2026-05-19 20:17:32,905 - INFO - Starting transformation...
+2026-05-19 20:17:32,922 - INFO - Transformation complete — 10 rows transformed!
