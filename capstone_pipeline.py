@@ -1,10 +1,14 @@
+import os
 import requests
 import pandas as pd
 from sqlalchemy import create_engine
 from snowflake.sqlalchemy import URL
 import logging
-
+import time
 from datetime import datetime
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 
@@ -62,8 +66,7 @@ def extract_weather_data():
     return df
 
 # Test extraction
-df = extract_weather_data()
-print(df)
+
 
 
 def transform_data(df):
@@ -92,9 +95,7 @@ def transform_data(df):
     
     logging.info(f"Transformation complete — {len(df)} rows transformed!")
     return df
-df = extract_weather_data()
-df = transform_data(df)
-print(df[['city', 'temperature', 'heat_category', 'weather_description']])
+
 
 #####
 
@@ -117,13 +118,13 @@ def load_to_snowflake(df):
     logging.info("Connecting to Snowflake...")
     
     snowflake_engine = create_engine(URL(
-        account='ALKLZGQ-JZ69493',
-        user='subiyasnowflake84',
-        password='Subiyatabassum84',
-        database='WEATHER_DB',
-        schema='RAW',
-        warehouse='WEATHER_WH'
-    ))
+    account=os.getenv('SNOWFLAKE_ACCOUNT'),
+    user=os.getenv('SNOWFLAKE_USER'),
+    password=os.getenv('SNOWFLAKE_PASSWORD'),
+    database='WEATHER_DB',
+    schema='RAW',
+    warehouse='WEATHER_WH'
+))
     
     logging.info("Loading data into Snowflake...")
     df.to_sql(

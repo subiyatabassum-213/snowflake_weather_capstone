@@ -72,3 +72,167 @@
 2026-05-19 20:17:32,903 - INFO - Extracted 10 cities successfully!
 2026-05-19 20:17:32,905 - INFO - Starting transformation...
 2026-05-19 20:17:32,922 - INFO - Transformation complete — 10 rows transformed!
+2026-06-04 17:45:32,184 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 17:45:34,877 - ERROR - Failed to extract Mumbai: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=19.07&longitude=72.87&current_weather=True
+2026-06-04 17:45:39,428 - ERROR - Failed to extract Delhi: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=28.61&longitude=77.2&current_weather=True
+2026-06-04 17:59:42,116 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 17:59:43,589 - ERROR - Failed to extract Mumbai: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=19.07&longitude=72.87&current_weather=True
+2026-06-04 18:00:49,032 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:01:28,794 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:01:30,700 - ERROR - Failed to extract Mumbai: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=19.07&longitude=72.87&current_weather=True
+2026-06-04 18:01:31,515 - ERROR - Failed to extract Delhi: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=28.61&longitude=77.2&current_weather=True
+2026-06-04 18:08:13,316 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:08:14,262 - ERROR - Failed to extract Mumbai: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=19.07&longitude=72.87&current_weather=True
+2026-06-04 18:08:15,089 - ERROR - Failed to extract Delhi: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=28.61&longitude=77.2&current_weather=True
+2026-06-04 18:08:16,728 - ERROR - Failed to extract Bangalore: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=12.97&longitude=77.59&current_weather=True
+2026-06-04 18:08:17,541 - ERROR - Failed to extract Chennai: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=13.08&longitude=80.27&current_weather=True
+2026-06-04 18:08:20,212 - ERROR - Failed to extract Kolkata: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=22.57&longitude=88.36&current_weather=True
+2026-06-04 18:08:21,130 - ERROR - Failed to extract Hyderabad: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=17.38&longitude=78.47&current_weather=True
+2026-06-04 18:08:21,958 - ERROR - Failed to extract Pune: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=18.52&longitude=73.85&current_weather=True
+2026-06-04 18:11:41,271 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:11:41,289 - ERROR - Failed to extract Mumbai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=19.07&longitude=72.87&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E670>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,302 - ERROR - Failed to extract Delhi: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.61&longitude=77.2&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E6D0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,302 - ERROR - Failed to extract Bangalore: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=12.97&longitude=77.59&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E670>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,302 - ERROR - Failed to extract Chennai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=13.08&longitude=80.27&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E640>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,318 - ERROR - Failed to extract Kolkata: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=22.57&longitude=88.36&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E6A0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,318 - ERROR - Failed to extract Hyderabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=17.38&longitude=78.47&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E700>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,333 - ERROR - Failed to extract Pune: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=18.52&longitude=73.85&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E7C0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,333 - ERROR - Failed to extract Ahmedabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=23.02&longitude=72.57&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E6D0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,339 - ERROR - Failed to extract Jaipur: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.91&longitude=75.79&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E820>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,349 - ERROR - Failed to extract Lucknow: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.85&longitude=80.95&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E790>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,360 - INFO - Extracted 0 cities successfully!
+2026-06-04 18:11:41,364 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:11:41,374 - ERROR - Failed to extract Mumbai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=19.07&longitude=72.87&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601EC40>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,380 - ERROR - Failed to extract Delhi: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.61&longitude=77.2&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601EC10>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,383 - ERROR - Failed to extract Bangalore: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=12.97&longitude=77.59&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E790>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,388 - ERROR - Failed to extract Chennai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=13.08&longitude=80.27&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E8E0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,396 - ERROR - Failed to extract Kolkata: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=22.57&longitude=88.36&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601EAC0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,400 - ERROR - Failed to extract Hyderabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=17.38&longitude=78.47&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601EA00>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,407 - ERROR - Failed to extract Pune: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=18.52&longitude=73.85&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E880>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,419 - ERROR - Failed to extract Ahmedabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=23.02&longitude=72.57&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601E8B0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,423 - ERROR - Failed to extract Jaipur: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.91&longitude=75.79&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601EA90>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,431 - ERROR - Failed to extract Lucknow: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.85&longitude=80.95&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x000001CBB601EA30>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:11:41,432 - INFO - Extracted 0 cities successfully!
+2026-06-04 18:11:41,432 - INFO - Starting transformation...
+2026-06-04 18:12:09,012 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:12:09,034 - ERROR - Failed to extract Mumbai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=19.07&longitude=72.87&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE670>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,048 - ERROR - Failed to extract Delhi: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.61&longitude=77.2&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE6D0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,056 - ERROR - Failed to extract Bangalore: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=12.97&longitude=77.59&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE670>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,064 - ERROR - Failed to extract Chennai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=13.08&longitude=80.27&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE640>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,071 - ERROR - Failed to extract Kolkata: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=22.57&longitude=88.36&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE6A0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,079 - ERROR - Failed to extract Hyderabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=17.38&longitude=78.47&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE700>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,087 - ERROR - Failed to extract Pune: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=18.52&longitude=73.85&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE7C0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,094 - ERROR - Failed to extract Ahmedabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=23.02&longitude=72.57&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE6D0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,100 - ERROR - Failed to extract Jaipur: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.91&longitude=75.79&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE820>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,107 - ERROR - Failed to extract Lucknow: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.85&longitude=80.95&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE790>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,107 - INFO - Extracted 0 cities successfully!
+2026-06-04 18:12:09,120 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:12:09,123 - ERROR - Failed to extract Mumbai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=19.07&longitude=72.87&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEEC40>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,123 - ERROR - Failed to extract Delhi: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.61&longitude=77.2&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEEC10>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,138 - ERROR - Failed to extract Bangalore: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=12.97&longitude=77.59&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE790>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,144 - ERROR - Failed to extract Chennai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=13.08&longitude=80.27&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE8E0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,146 - ERROR - Failed to extract Kolkata: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=22.57&longitude=88.36&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEEAC0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,160 - ERROR - Failed to extract Hyderabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=17.38&longitude=78.47&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEEA00>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,175 - ERROR - Failed to extract Pune: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=18.52&longitude=73.85&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE880>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,181 - ERROR - Failed to extract Ahmedabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=23.02&longitude=72.57&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEE8B0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,188 - ERROR - Failed to extract Jaipur: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.91&longitude=75.79&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEEA90>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,196 - ERROR - Failed to extract Lucknow: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.85&longitude=80.95&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x00000210AEDEEA30>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:12:09,199 - INFO - Extracted 0 cities successfully!
+2026-06-04 18:12:09,199 - INFO - Starting transformation...
+2026-06-04 18:13:20,479 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:13:20,505 - ERROR - Failed to extract Mumbai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=19.07&longitude=72.87&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E670>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,510 - ERROR - Failed to extract Delhi: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.61&longitude=77.2&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E6D0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,510 - ERROR - Failed to extract Bangalore: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=12.97&longitude=77.59&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E670>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,510 - ERROR - Failed to extract Chennai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=13.08&longitude=80.27&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E640>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,510 - ERROR - Failed to extract Kolkata: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=22.57&longitude=88.36&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E6A0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,526 - ERROR - Failed to extract Hyderabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=17.38&longitude=78.47&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E700>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,526 - ERROR - Failed to extract Pune: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=18.52&longitude=73.85&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E7C0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,526 - ERROR - Failed to extract Ahmedabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=23.02&longitude=72.57&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E6D0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,542 - ERROR - Failed to extract Jaipur: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.91&longitude=75.79&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E820>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,547 - ERROR - Failed to extract Lucknow: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.85&longitude=80.95&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E790>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,547 - INFO - Extracted 0 cities successfully!
+2026-06-04 18:13:20,558 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:13:20,558 - ERROR - Failed to extract Mumbai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=19.07&longitude=72.87&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053EC40>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,558 - ERROR - Failed to extract Delhi: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=28.61&longitude=77.2&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053EC10>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,558 - ERROR - Failed to extract Bangalore: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=12.97&longitude=77.59&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E790>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,578 - ERROR - Failed to extract Chennai: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=13.08&longitude=80.27&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E8E0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,582 - ERROR - Failed to extract Kolkata: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=22.57&longitude=88.36&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053EAC0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,588 - ERROR - Failed to extract Hyderabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=17.38&longitude=78.47&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053EA00>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,594 - ERROR - Failed to extract Pune: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=18.52&longitude=73.85&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E880>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,595 - ERROR - Failed to extract Ahmedabad: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=23.02&longitude=72.57&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053E8B0>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,605 - ERROR - Failed to extract Jaipur: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.91&longitude=75.79&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053EA90>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,610 - ERROR - Failed to extract Lucknow: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Max retries exceeded with url: /v1/forecast?latitude=26.85&longitude=80.95&current_weather=True (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x0000024A6053EA30>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed'))
+2026-06-04 18:13:20,611 - INFO - Extracted 0 cities successfully!
+2026-06-04 18:13:20,611 - INFO - Starting transformation...
+2026-06-04 18:18:54,052 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:18:54,907 - ERROR - Failed to extract Mumbai: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=19.07&longitude=72.87&current_weather=True
+2026-06-04 18:18:55,675 - ERROR - Failed to extract Delhi: 502 Server Error: Bad Gateway for url: https://api.open-meteo.com/v1/forecast?latitude=28.61&longitude=77.2&current_weather=True
+2026-06-04 18:28:31,402 - INFO - Pipeline started!
+2026-06-04 18:28:31,402 - INFO - Starting extraction from Open Meteo API...
+2026-06-04 18:28:43,093 - INFO - Extracted data for Mumbai
+2026-06-04 18:28:43,571 - ERROR - Failed to extract Delhi: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:44,054 - ERROR - Failed to extract Bangalore: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:55,186 - INFO - Extracted data for Chennai
+2026-06-04 18:28:55,811 - ERROR - Failed to extract Kolkata: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:56,242 - ERROR - Failed to extract Hyderabad: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:56,630 - ERROR - Failed to extract Pune: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:57,006 - ERROR - Failed to extract Ahmedabad: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:57,408 - ERROR - Failed to extract Jaipur: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:57,806 - ERROR - Failed to extract Lucknow: ('Connection aborted.', OSError(0, 'Error'))
+2026-06-04 18:28:57,817 - INFO - Extracted 2 cities successfully!
+2026-06-04 18:28:57,817 - INFO - Starting transformation...
+2026-06-04 18:28:57,843 - INFO - Transformation complete — 2 rows transformed!
+2026-06-04 18:28:57,843 - INFO - Starting validation...
+2026-06-04 18:28:57,858 - INFO - Validation passed — data is clean!
+2026-06-04 18:28:57,858 - INFO - Connecting to Snowflake...
+2026-06-04 18:28:57,963 - INFO - Loading data into Snowflake...
+2026-06-04 18:28:58,122 - INFO - Snowflake Connector for Python Version: 4.0.0, Python Version: 3.9.0, Platform: Windows-10-10.0.26100-SP0
+2026-06-04 18:28:58,122 - INFO - Connecting to GLOBAL Snowflake domain
+2026-06-04 18:29:18,643 - INFO - Successfully loaded 2 rows into Snowflake!
+2026-06-04 18:29:18,643 - INFO - Pipeline completed successfully!
+2026-06-05 12:12:29,727 - INFO - Pipeline started!
+2026-06-05 12:12:29,729 - INFO - Starting extraction from Open Meteo API...
+2026-06-05 12:12:30,532 - INFO - Extracted data for Mumbai
+2026-06-05 12:12:31,310 - INFO - Extracted data for Delhi
+2026-06-05 12:12:32,089 - INFO - Extracted data for Bangalore
+2026-06-05 12:12:32,796 - INFO - Extracted data for Chennai
+2026-06-05 12:12:33,606 - INFO - Extracted data for Kolkata
+2026-06-05 12:12:34,335 - INFO - Extracted data for Hyderabad
+2026-06-05 12:12:35,126 - INFO - Extracted data for Pune
+2026-06-05 12:12:35,903 - INFO - Extracted data for Ahmedabad
+2026-06-05 12:12:36,627 - INFO - Extracted data for Jaipur
+2026-06-05 12:12:37,353 - INFO - Extracted data for Lucknow
+2026-06-05 12:12:37,369 - INFO - Extracted 10 cities successfully!
+2026-06-05 12:12:37,369 - INFO - Starting transformation...
+2026-06-05 12:12:37,400 - INFO - Transformation complete — 10 rows transformed!
+2026-06-05 12:12:37,400 - INFO - Starting validation...
+2026-06-05 12:12:37,402 - INFO - Validation passed — data is clean!
+2026-06-05 12:12:37,402 - INFO - Connecting to Snowflake...
+2026-06-05 12:12:37,462 - INFO - Loading data into Snowflake...
+2026-06-05 12:12:37,501 - INFO - Snowflake Connector for Python Version: 4.0.0, Python Version: 3.9.0, Platform: Windows-10-10.0.26100-SP0
+2026-06-05 12:12:37,501 - INFO - Connecting to GLOBAL Snowflake domain
+2026-06-05 12:12:52,478 - INFO - Successfully loaded 10 rows into Snowflake!
+2026-06-05 12:12:52,478 - INFO - Pipeline completed successfully!
+2026-06-06 13:27:25,698 - INFO - Pipeline started!
+2026-06-06 13:27:25,699 - INFO - Starting extraction from Open Meteo API...
+2026-06-06 13:27:26,494 - INFO - Extracted data for Mumbai
+2026-06-06 13:27:27,209 - INFO - Extracted data for Delhi
+2026-06-06 13:27:27,925 - INFO - Extracted data for Bangalore
+2026-06-06 13:27:28,628 - INFO - Extracted data for Chennai
+2026-06-06 13:27:29,256 - INFO - Extracted data for Kolkata
+2026-06-06 13:27:29,946 - INFO - Extracted data for Hyderabad
+2026-06-06 13:27:30,640 - INFO - Extracted data for Pune
+2026-06-06 13:27:31,401 - INFO - Extracted data for Ahmedabad
+2026-06-06 13:27:32,148 - INFO - Extracted data for Jaipur
+2026-06-06 13:27:32,893 - INFO - Extracted data for Lucknow
+2026-06-06 13:27:32,905 - INFO - Extracted 10 cities successfully!
+2026-06-06 13:27:32,908 - INFO - Starting transformation...
+2026-06-06 13:27:32,935 - INFO - Transformation complete — 10 rows transformed!
+2026-06-06 13:27:32,936 - INFO - Starting validation...
+2026-06-06 13:27:32,946 - INFO - Validation passed — data is clean!
+2026-06-06 13:27:32,946 - INFO - Connecting to Snowflake...
+2026-06-06 13:27:33,015 - INFO - Loading data into Snowflake...
+2026-06-06 13:27:33,105 - INFO - Snowflake Connector for Python Version: 4.0.0, Python Version: 3.9.0, Platform: Windows-10-10.0.26100-SP0
+2026-06-06 13:27:33,107 - INFO - Connecting to GLOBAL Snowflake domain
+2026-06-06 13:27:54,256 - INFO - Successfully loaded 10 rows into Snowflake!
+2026-06-06 13:27:54,256 - INFO - Pipeline completed successfully!
